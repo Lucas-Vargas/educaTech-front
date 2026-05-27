@@ -1,0 +1,6 @@
+<h2>Listagem de cursos</h2>
+<div *ngFor="let curso of cursos">
+    <h4>ID: {{ curso.id }}</h4>
+    <p>{{ curso.nome }}</p>
+    <button [routerLink]="['/cursoDetalhe', curso.id]"> Detalhes do curso</button>
+</div>

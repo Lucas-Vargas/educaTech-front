@@ -1,0 +1,47 @@
+:host {
+  display: block;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.18);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #eef6ff;
+  font-size: 2rem;
+}
+
+p {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #d9e6ff;
+  line-height: 1.85;
+}
+
+strong {
+  color: #8cb8ff;
+}
+
+button {
+  margin-top: 1.4rem;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.9rem 1.5rem;
+  color: #fff;
+  background: linear-gradient(135deg, #4a8bff 0%, #8eb7ff 100%);
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 18px 32px rgba(74, 139, 255, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 24px 46px rgba(74, 139, 255, 0.3);
+}
